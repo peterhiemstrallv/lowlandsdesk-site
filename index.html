@@ -62,13 +62,76 @@ footer{padding:28px 0;font-size:14px;color:var(--soft)}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.steps,.facts,.plans{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.pic{grid-template-columns:minmax(0,1fr)}.scan{height:110px}nav{gap:14px;font-size:14px}.hide-sm{display:none}header .wrap{padding-block:10px}.date{font-size:15px}}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft);font-weight:400}.stack td:empty{display:none}}
+.plans.two{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:900px){.plans.two{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
-<header><div class="wrap"><a class="logo" href="/">Lowlands<span>Desk</span></a></div></header>
-<main><div class="wrap hero" style="grid-template-columns:minmax(0,1fr)"><div>
+<header><div class="wrap"><a class="logo" href="/">Lowlands<span>Desk</span></a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#desks">Desks</a><a href="#principles" class="hide-sm">Principles</a><a href="#faq">Questions</a></nav></div></header>
+<main>
+<div class="wrap hero">
+<div>
 <h1>Recurring paperwork, handled.</h1>
-<p class="lead">Lowlands Desk takes regulatory and administrative desk work off the hands of small organisations. Software does the repetitive part, and a person checks every result before it is delivered.</p>
-<p class="small">Questions: <a href="mailto:hello@lowlandsdesk.com">hello@lowlandsdesk.com</a></p>
-</div></div></main>
+<p class="lead">Lowlands Desk takes regulatory and administrative desk work off the hands of small organisations and the firms that serve them. Software does the repetitive part. A person checks every result before it reaches you.</p>
+<a class="btn" href="#desks">See our desks</a>
+</div>
+<div class="pic" aria-hidden="true">
+<div class="doc"><b>What you send</b>
+<div class="field">Town, permit number, deadline</div>
+<div class="field">Last year's report (PDF)</div>
+<div class="field">Anything you already have</div></div>
+<div class="doc"><b>What you get back</b>
+<div class="field">Draft document<small>every figure sourced</small></div>
+<div class="field">Open questions list<small>for your decision</small></div>
+<div class="field">Fixed price<small>agreed up front</small></div></div>
+</div>
+</div>
+
+<div class="band" id="how"><div class="wrap">
+<h2>How it works</h2>
+<p class="lead">Each desk handles one kind of recurring filing, report or plan. You stay the one who decides and signs.</p>
+<div class="steps">
+<div><h3>1. You send the basics</h3><p class="small">A short intake: who it is for, the deadline, and the documents you already have. No new software to install.</p></div>
+<div><h3>2. We prepare the draft</h3><p class="small">We gather the public data, fill in the forms and tables, and write the draft text. Every number links to where it came from.</p></div>
+<div><h3>3. You review and file</h3><p class="small">You get the draft plus a short list of points that need your judgement. You edit, approve and submit under your own name.</p></div>
+</div></div></div>
+
+<section id="desks"><div class="wrap">
+<h2>Our desks</h2>
+<p class="lead">We open a desk only where a deadline is real and the work repeats every year.</p>
+<div class="plans two">
+<div class="plan main">
+<h3>Watershed Desk</h3>
+<p class="small">For New Jersey municipal engineering firms. Draft desk work for Tier A Watershed Improvement Plans, MS4 annual reports and stormwater pollution prevention plans. Your PE reviews and seals.</p>
+<p><a class="btn" href="/stormwater/">Visit Watershed Desk</a></p>
+</div>
+<div class="plan">
+<h3>More desks</h3>
+<p class="small">We are looking at other recurring filings for small organisations in the US. Have a report your team rewrites every year? Tell us about it.</p>
+<p><a href="mailto:hello@lowlandsdesk.com?subject=Idea%20for%20a%20desk">hello@lowlandsdesk.com</a></p>
+</div>
+</div></div></section>
+
+<div class="band" id="principles"><div class="wrap">
+<h2>How we work</h2>
+<div class="facts">
+<div class="fact"><strong>Sourced</strong><p class="small">Every figure in a draft points to a public record or a document you gave us. Nothing is made up to fill a gap; gaps are listed as open questions.</p></div>
+<div class="fact"><strong>Reviewed</strong><p class="small">A person checks each draft before delivery. You keep the professional judgement and the signature.</p></div>
+<div class="fact"><strong>Fixed price</strong><p class="small">Each desk has a published price per document. No hourly billing and no long contract to start.</p></div>
+</div></div></div>
+
+<section id="faq"><div class="wrap faq">
+<h2>Questions</h2>
+<details><summary>Do you replace our engineer, clerk or consultant?</summary><p>No. We prepare the draft so your own professional spends their time on review and decisions instead of copying data into forms.</p></details>
+<details><summary>What do you do with our documents?</summary><p>We use them only to prepare your draft and do not share them with anyone else.</p></details>
+<details><summary>What if a draft is not usable?</summary><p>Tell us what is missing and we fix it.</p></details>
+<details><summary>Who is behind Lowlands Desk?</summary><p>Lowlands Desk is run by Lowlands Ventures LLC, a small company in New Jersey that builds services for organisations without a large back office.</p></details>
+</div></section>
+
+<div class="cta"><div class="wrap">
+<h2>Have a question?</h2>
+<p class="lead">Write to us. We read every message.</p>
+<a class="mail" href="mailto:hello@lowlandsdesk.com">hello@lowlandsdesk.com</a>
+</div></div>
+</main>
 <footer><div class="wrap">Lowlands Desk &middot; Powered by Lowlands Ventures<br>Lowlands Ventures LLC &middot; 4 S Orange Ave, Unit #2110 &middot; South Orange, NJ 07079</div></footer>
 <script data-goatcounter="https://lowlandsdesk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
